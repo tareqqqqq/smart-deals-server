@@ -81,7 +81,7 @@ try{
       const usersCollection = db.collection('users');
 //   jwr related apis 
 
-// 5020a9823a736ae085fa0fce439943a483e15814cbf2c21296da0f0a4743c9a9c96c3079f00774b7052ab9d101315c7f64143c37fb14e4f6c28e7afc49337685
+// 
 
       app.post('/getToken',(req,res)=>{
         
