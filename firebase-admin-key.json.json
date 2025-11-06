@@ -1,0 +1,15 @@
+{
+  "type": "service_account",
+  "project_id": "smart-deals-b6f99",
+  "private_key_id": "1215730330d71c0c12bbc49b05509fa5591eca07",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCw3FjH/L93J95k\n+cplYyAuDVuwBtty7YjIIPlAqARjugSx/IPHtMYOP5NMc8YM2y63VNQj8B9Y1exw\nRq9zQm4SAOkbH+xkvzCKS8IRzpgVI3jlefCEzILzYWqPeUoV3zLFa4FECbJjSFVA\nDCPwA6LoApsqR/pGUy9DhZRF8SYiaL8xcwrXeHWbiBnyVmxyY5a8J9QVhEbeCLlr\nh+2cKmFM7mo6dYL2Z9qrl2VPmcmUeYZaI3r9Q+8xlboGTm0xoeolNX8yVAzVEcD9\ntTIIfm3V44//HFtX1zJVFYZ0M/aAc5j+kg6QQza10zrdNga6VisrXfXQpbPzHTLM\nbD1sTPCjAgMBAAECggEAHdSsrN62tLRm0IVJXByCGwJpyqD9dr8V6RuWrw8n3mJL\n1HGREKgvF8wlXinQ5+44TPfj6EPiJau/e5iQk1JLGoJIzyhtSPjuiQUKMNK12Crp\ng1sz9FJCbCasQJLmqhXBjIb7gKxaCGD08B6cGSmj2ppF7bXCQwZY3Hy1a66nDfpw\nfBGxJtCtVGS7D9Lt9J7tzVOFEQP9vnuG1MNl8OABzD9g+97GGSNDMFG34z8w8e9f\nhxHFVkz1zXzeulUOz6iHwiV+rOuatruZjjbA08bEnasmPqD5uG+4SmDtx7zwN3wp\n4Qc/s0MMxgot4XR1v/NPKUWMRdjgl7xwnARpmOxdYQKBgQD0eXo8h1yPrCsDq8u/\ny2iqB/6Xo0iv6SBWz/Y4g9XgYvNJD0yLwwo095Cl6k714X8ybQKUv2bEigD+SHKd\nuA98Fsq66lrR8yIAfOcKabBkYq2uvU+3w9BoH7Ztbmg/7NRNWLEST1y4KE5vVLbD\nmAinNDdQGNIuS+ZqbyRvddZUiwKBgQC5MtmDT+177zkoJDhfT74lQJEeU7shzqp5\nS/1JuTGoI7Zdch/7DA57bKzuniVZ5x/nfESCMWXBmEfLRtN+N2YSGWlnivFpJYHg\n+fdajtWfvfkor0Rc9O/YeN//TPhRjBBHru5auwYVG43gD4Gkk+WBc2friI4gnodS\nYbQPDhYfSQKBgDn/x9wsUO1U7y+DxmbOHxqXovLerhPtvtpZpBRsUoVVdFpU4tgV\ngYpnYU27dNgok0CnVAFuFzdxdiLdlTONwz6xOY92oe1FPT/YYge6Yzqtnn7iMtNq\nBTtuqpzzoI/p48Ql0nyBj4GxLkqDUoi8vPDOFoFOIi8RmqyNiZtX3W1ZAoGBAJdL\n927TSUxKbwNgM72Jw+ljCisgdGx2DcbyUYZ9CRg3tLA6n+3UN7CVY+G8yP7dVq8i\nUkWaXWr/IQfsYLNoRrbak8XHONmRjr1g+La+ob7S0E5wgQUABUFv3m8PTn4wUsx9\nGLR+vcVYsVsuz9bIDGLpCSjecl4rpJmkwBjchS4hAoGBAMoeifXQTwQWp3wd/b3+\niImkBk3SjslRhkwLXnwMKu1ph/MIeB126Vz5vk5tRD0LEt5A0bkSmkol4TVU+VJU\n0g6clfb7d0tTWkxJHiSiuhx2KyL2oIvvYvnOVnLRbXx+fpYNMdtf1lia72APZao8\nhxS8GhFjsmR3oarBichyvIqL\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@smart-deals-b6f99.iam.gserviceaccount.com",
+  "client_id": "113259078551048181024",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40smart-deals-b6f99.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+
+
